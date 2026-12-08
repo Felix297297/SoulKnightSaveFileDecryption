@@ -1,7 +1,7 @@
 # 元氣騎士（Soul Knight）iOS 存檔解密與修改教學
 
 > [!TIP]
-> **📖 完整圖文教學與腳本用法（Notion）**：[點此查看元氣騎士存檔解密完整教學]([https://app.notion.com/p/42b1f38eb70f8020aec2ee2e52264a67](https://feline-lillipilli-14f.notion.site/42b1f38eb70f8020aec2ee2e52264a67?source=copy_link))
+> **📖 完整圖文教學與腳本用法（Notion）**：[點此查看元氣騎士存檔解密完整教學](https://feline-lillipilli-14f.notion.site/42b1f38eb70f8020aec2ee2e52264a67?source=copy_link)
 
 > [!WARNING]
 > 修改遊戲存檔與透過 iMazing 恢復應用程式資料存在存檔損毀或資料覆蓋風險，**操作前請務必完整備份手機與原始存檔**。恢復重啟後於「將此設為您的新 iPhone」畫面務必選擇 **「自訂設定 → 不傳輸 App 與資料」**。
